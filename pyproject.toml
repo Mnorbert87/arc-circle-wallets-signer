@@ -1,0 +1,14 @@
+[project]
+name = "arc-circle-wallets-signer"
+version = "0.1.0"
+description = "Send USDC on Arc through Circle Developer-Controlled Wallets (server-side signing, no private key on your side). Drop-in executor for the Arc payments stack. MCP-ready."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+live = ["circle-developer-controlled-wallets>=3.0.0"]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
